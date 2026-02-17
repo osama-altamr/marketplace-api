@@ -1,0 +1,9 @@
+# Dependencies and build
+node_modules
+dist
+build
+coverage
+
+# Lock files and generated
+package-lock.json
+*.min.js
